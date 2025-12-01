@@ -1,0 +1,44 @@
+{
+  "name": "spello",
+  "version": "1.0.0",
+  "productName": "Spello",
+  "description": "Desktop spelling checker app using SerpAPI",
+  "main": "electron.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.spello.app",
+    "productName": "Spello",
+    "mac": {
+      "category": "public.app-category.education",
+      "icon": "src/assets/logo.icns"
+    },
+    "win": {
+      "icon": "src/assets/logo.png"
+    },
+    "linux": {
+      "icon": "src/assets/logo.png"
+    }
+  },
+  "keywords": [
+    "spelling",
+    "spell-check",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "electron-store": "^8.1.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^26.0.12",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sharp": "^0.34.5"
+  }
+}

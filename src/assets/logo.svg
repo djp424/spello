@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="pencilGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F5A623;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F8E71C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5A623;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- The Letter S - Centered (Shifted X-10, Y-5) -->
+  <path d="M50,20 C20,20 20,50 50,50 C80,50 80,80 50,80" 
+        fill="none" 
+        stroke="#4A90E2" 
+        stroke-width="8" 
+        stroke-linecap="round" />
+
+  <!-- The Pencil - Centered tip at (50, 80) -->
+  <g transform="translate(50, 80) rotate(30)">
+    <!-- Pencil Cone -->
+    <path d="M-5,-15 L5,-15 L0,0 Z" fill="#E6C8A0" />
+    <!-- Lead -->
+    <path d="M-1.5,-4.5 L1.5,-4.5 L0,0 Z" fill="#333" />
+    <!-- Body -->
+    <rect x="-5" y="-55" width="10" height="40" fill="url(#pencilGrad)" />
+    <!-- Eraser Metal -->
+    <rect x="-5" y="-60" width="10" height="5" fill="#999" />
+    <!-- Eraser -->
+    <rect x="-5" y="-68" width="10" height="8" fill="#D0021B" />
+  </g>
+</svg>
